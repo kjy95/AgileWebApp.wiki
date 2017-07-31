@@ -7,4 +7,4 @@
 * git branch 원하는branch이름
 3. 생성한 branch로 이동
 * git checkout 원하는branch이름
-4. 에디터로 폴더 열고 코드작성
+4. 마이그래이션후 에디터로 폴더 열고 코드작성
