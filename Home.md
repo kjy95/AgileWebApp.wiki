@@ -7,4 +7,4 @@
 * git branch 원하는branch이름
 3. 생성한 branch로 이동
 * git checkout 원하는branch이름
-4. migrate후 에디터로 폴더 열고 코드작성
+4. setting.py에서 자신 계정 비번으로 바꾸기-->migrate하기--> 에디터로 폴더 열고 각자 맡은 부분 코드작성
